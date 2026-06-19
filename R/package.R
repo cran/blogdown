@@ -2,7 +2,7 @@
 #'
 #' The comprehensive documentation of this package is the book \bold{blogdown:
 #' Creating Websites with R Markdown}
-#' (\url{https://bookdown.org/yihui/blogdown/}). You are expected to read at
+#' (\url{https://pkg.yihui.org/blogdown/}). You are expected to read at
 #' least the first chapter. If you are really busy or do not care about an
 #' introduction to \pkg{blogdown} (e.g., you are very familiar with creating
 #' websites), set your working directory to an empty directory, and run
@@ -11,9 +11,7 @@
 #' @aliases blogdown-package
 #' @import utils
 #' @import stats
-#' @importFrom xfun in_dir read_utf8 write_utf8 is_windows is_macos
-#'   file_exists dir_exists file_ext msg_cat dir_create del_empty_dir proc_kill
-#'   set_envvar exit_call existing_files
+#' @importFrom xfun in_dir read_utf8 write_utf8 is_windows is_macos file_exists dir_exists file_ext msg_cat dir_create del_empty_dir proc_kill set_envvar exit_call existing_files
 #' @examples if (interactive()) blogdown::new_site()
 NULL
 
