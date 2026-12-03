@@ -1,11 +1,11 @@
-c768e413662a64ddd69d1c1d0e0ad349 *DESCRIPTION
+64a09e2aa00cfdcade2127c0feec61c3 *DESCRIPTION
 03022ec48a81511cd37a37e4268dac49 *NAMESPACE
 588bb4003b09025c07b6f99452ba186a *R/addin.R
 e7433ab98b15dd0386ab63da2cab40c3 *R/check.R
 25596acfa57a35f798e765268ec46535 *R/clean.R
 0982a707ca65f44a4c6eab7366efbfdc *R/format.R
 540bb32198ccd00ea8f57f5172565c8f *R/hugo.R
-2592248879784f31e38f861f23f65d4b *R/install.R
+bfd2d1c943b0df1e8352cd4728cfc72c *R/install.R
 1e23dd69fdf73f935837a55ec7d01f2b *R/package.R
 105ee461ae44901a407e6c2a4615d59a *R/render.R
 bf7806b8f588a4894055bdc5bc8cc7b0 *R/serve.R
@@ -42,7 +42,7 @@ a08a07b8a59acdcf5418f750a97d68c8 *man/find_yaml.Rd
 58ffa92104f79c054ee070ccb10cdb06 *man/html_page.Rd
 2b75f0b697f2090a7060f4f5369370bb *man/hugo_cmd.Rd
 a45e62e0c94c1a3648ac07eb994e7bf4 *man/hugo_installers.Rd
-fb457167f8186ae42eb0073e46dd1dad *man/install_hugo.Rd
+fbde550bfab6e44fb385a8a4d4918a71 *man/install_hugo.Rd
 aa87f833b765a15e18017ecb023774b7 *man/install_theme.Rd
 67f6e4121b3ef989416bc7a2039fe477 *man/read_toml.Rd
 63e3eb5ea2682ba7558686bc7efbd451 *man/serve_site.Rd
